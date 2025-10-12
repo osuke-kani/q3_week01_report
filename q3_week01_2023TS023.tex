@@ -1,0 +1,43 @@
+\documentclass[11pt]{jsarticle}
+
+\title{宮澤研究室 raspberry}
+\author{2023TS023：可児桜将}
+\date{2025年9月28日}
+
+\begin{document}
+
+\maketitle
+
+\section{ssh、scpについて}
+sshとscpについてまとめた。
+\subsection{ssh}
+リモートのサーバに安全にログインしたり、コマンドを実行するためのコマンド。
+
+\subsection{scp}
+sshを使ってファイルをコピーするためのコマンド。どちらからでもファアイルをコピーすることができる。
+
+今回はraspberry Piでスクリーンショットした画像を送るために使った。
+
+\section{ログイン}
+sshコマンドを使ってログインすることができた。
+
+ssh kani@192.168.11.11
+
+というコマンドを使ってログインすることができた。
+\section{転送}
+scpコマンドを使ってLaTeXのファイルをraspberry側に転送した。
+
+scp test.tex kani@192.168.11.11:/home/kani/
+
+と端末に打ち込んで実行した。
+
+転送した証拠として撮ったスクリーンショットも貸与ノートPC側に
+
+scp kani@192.168.11.11:/home/kani/画像/file.png ./file.png
+
+と端末に打ち込んで転送した。
+
+写真ということもあり文書のファイルでは1秒で転送できたところ、スクリーンショットは５分ほど転送に時間がかかった。
+
+
+\end{document}
